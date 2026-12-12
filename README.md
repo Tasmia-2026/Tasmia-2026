@@ -19,7 +19,16 @@
 
 ### 🛠️ Languages and Tools
 
-<!-- More skills will be added here -->
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,python,git,github,vscode" />
+</p>
+
+### 📚 Currently Exploring
+
+- Data Structures & Algorithms
+- Artificial Intelligence
+- Machine Learning
+
 
 ### 📫 Connect with Me
 
