@@ -17,18 +17,20 @@
 - 🌱 Always learning and improving my skills.
 - 🎯 Aspiring to become an AI Engineer.
 
-### 🛠️ Languages and Tools
+
+### 🛠️ Languages and Technologies
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,python,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=cpp,java,mysql" />
 </p>
 
-### 📚 Currently Exploring
+### 📚 Core Computer Science Subjects
 
-- Data Structures & Algorithms
-- Artificial Intelligence
-- Machine Learning
-
+- C++
+- Data Structures
+- Database Management Systems (DBMS)
+- Java
+- Algorithms
 
 ### 📫 Connect with Me
 
