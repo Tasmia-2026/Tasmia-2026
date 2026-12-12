@@ -1,4 +1,30 @@
-## Hi there 👋
+
+<h1 align="center">Hello there 👋, I'm Tasmia Tabassum</h1>
+
+<h3 align="center">A Computer Science & Engineering Student | Aspiring AI Engineer</h3>
+
+<p align="center">
+  🌱 Currently learning Python, Data Structures & Algorithms, and Artificial Intelligence.
+</p>
+
+---
+
+### 👩‍💻 About Me
+
+- 🎓 Studying Computer Science & Engineering at AIUB.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 💻 Exploring programming and software development.
+- 🌱 Always learning and improving my skills.
+- 🎯 Aspiring to become an AI Engineer.
+
+### 🛠️ Languages and Tools
+
+<!-- More skills will be added here -->
+
+### 📫 Connect with Me
+
+- Portfolio: https://tasmiiaa.ct.ws/
+
 
 <!--
 **Tasmia-2026/Tasmia-2026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
